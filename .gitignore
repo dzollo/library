@@ -1,0 +1,10 @@
+/bin
+/generated
+/.idea
+
+/cover.out
+/cover.out.tmp
+.env
+
+/mocks/repository_mock/repository_mock.go
+/mocks/usecases_mock/usecases_mock.go
